@@ -5,8 +5,8 @@ description = "Infrastructure for the quack analytics projects: a CDK app for AW
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "aws-cdk-lib>=2.276.0",
-    "cdk-nag>=3.0.2",
+    "aws-cdk-lib>=2.278.0",
+    "cdk-nag>=3.1.0",
     "certifi>=2026.10.23",
     "constructs>=10.8.1",
     "gitpython>=3.2.1",
