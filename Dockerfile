@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:0.13.8-python3.14-trixie@sha256:b60feb07c9c2a9b41d8a6dd97fa76ecf2107ee31be002cc76c8a1814d0dba3dc
+FROM ghcr.io/astral-sh/uv:0.13.15-python3.14-trixie@sha256:9aa7f189ce3716028638847371ae5eea1b884312e220e62d54593afbbb97832b
 
 ARG PROJECT
 RUN test -n "$PROJECT" || (echo "PROJECT build arg is required" >&2 && exit 1)
